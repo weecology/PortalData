@@ -61,6 +61,9 @@ BOOTSTRAP_MACOS_OPENMP=${BOOTSTRAP_MACOS_OPENMP:-"TRUE"}
 ## Xcode selected after the macOS OpenMP install -- override for platforms needing a specific version
 BOOTSTRAP_MACOS_XCODE=${BOOTSTRAP_MACOS_XCODE:-"/Applications/Xcode.app"}
 
+## Default forced suggests as false and allow override
+_R_CHECK_FORCE_SUGGESTS_=${_R_CHECK_FORCE_SUGGESTS_:-"false"}
+
 R_BUILD_ARGS=${R_BUILD_ARGS-"--no-build-vignettes --no-manual"}
 R_CHECK_ARGS=${R_CHECK_ARGS-"--no-vignettes --no-manual --as-cran"}
 R_CHECK_INSTALL_ARGS=${R_CHECK_INSTALL_ARGS-"--install-args=--install-tests"}
